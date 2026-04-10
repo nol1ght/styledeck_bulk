@@ -63,13 +63,13 @@
     }
 
     .content-inner {
-      width: 100%;
+      width: 33.333%;
       max-width: 980px;
       text-align: center;
     }
 
     .content p {
-      font-size: clamp(1rem, 1.8vw, 1.2rem);
+      font-size: clamp(0.875rem, 1.55vw, 1.075rem);
       margin-bottom: 1em;
     }
 
@@ -80,6 +80,19 @@
     .lead {
       font-size: clamp(1.15rem, 2.2vw, 1.5rem);
       font-weight: 600;
+    }
+
+    .brand-style,
+    .brand-deck {
+      font-weight: 700;
+    }
+
+    .brand-style {
+      color: #c6a27a;
+    }
+
+    .brand-deck {
+      color: #000000;
     }
 
     .follow-btn {
@@ -113,6 +126,10 @@
         padding: 24px 16px;
       }
 
+      .content-inner {
+        width: 100%;
+      }
+
       .content p {
         text-align: left;
       }
@@ -126,7 +143,7 @@
     <section class="content">
       <div class="content-inner">
         <p class="lead">Стиль — это не случайность. Это выбор.</p>
-        <p>StyleDeck — сервис, который поможет вам взглянуть на свой гардероб по-новому. Организуйте вещи, собирайте свежие образы и открывайте для себя стильные сочетания, о которых раньше даже не думали.</p>
+        <p><span class="brand-style">Style</span><span class="brand-deck">Deck</span> — сервис, который поможет вам взглянуть на свой гардероб по-новому. Организуйте вещи, собирайте свежие образы и открывайте для себя стильные сочетания, о которых раньше даже не думали.</p>
         <p>Мы создаём пространство, где одежда превращается в идеи, а ваш гардероб — в колоду бесконечных образов.</p>
         <p>Следите за новостями — и готовьтесь раздавать стиль. ✨</p>
         <a class="follow-btn" href="https://t.me/+QPPhVhPOwkxmNjVi" target="_blank" rel="noopener noreferrer">
